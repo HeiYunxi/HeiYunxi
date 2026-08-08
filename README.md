@@ -1,4 +1,4 @@
-## Hi there 👋 I'm Yunxi Hei（黑昀熙）
+## Hi there 👋 I'm HEI Yunxi（黑昀熙）
 
 🎓 MSc Metaverse Technology @ **The Hong Kong Polytechnic University** · BEng Software Engineering @ **CQUPT**
 
