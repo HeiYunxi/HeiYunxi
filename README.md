@@ -8,9 +8,9 @@
 
 ### 🔭 What I'm Interesting On
 
-- **AI System Design** — architecting AI solutions for banking scenarios, covering knowledge bases, intelligent due diligence, and multi-layered agent platforms
-- **LLM + RAG Applications** — building end-to-end AI pipelines from natural language input to structured retrieval and generation
-- **VR / XR Interactive Experiences** — developing immersive cultural exploration games with Unity + SteamVR
+- System Design — Building scalable, reliable, and maintainable software architectures.
+- AI Applications — Applying AI technologies to solve practical problems and create intelligent products.
+- Interactive User Experiences — Designing intuitive, engaging, and immersive interactions between users and technology.
 
 ### 🌱 What I'm Learning
 - Software development lifecycle — from requirement analysis and design to delivery and iteration
