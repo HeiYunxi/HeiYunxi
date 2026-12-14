@@ -16,8 +16,7 @@ https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration
 ### GitHub Activity
 
 <p align="center">
-  <img width="49%" src="./profile/stats.svg" alt="GitHub stars, commits, pull requests, issues and contributions" />
-  <img width="49%" src="./profile/languages.svg" alt="Language percentages by code size in public repositories" />
+  <img width="420" src="./profile/languages.svg" alt="Language percentages by code size in public repositories" />
 </p>
 
 <picture>
