@@ -1,4 +1,11 @@
-## Hi there 👋 I'm HEI Yunxi（黑昀熙）
+<!-- Regenerate with readme-typing-svg
+https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2700&pause=1500&color=159F88&center=true&vCenter=true&width=680&height=58&lines=Hi%2C+I%27m+HEI+Yunxi+%28Austin%29;I+build+AI+apps+and+immersive+3D+experiences.;Exploring+agents%2C+computer+vision+and+XR.
+-->
+<p align="center">
+  <img src="./profile/intro.svg" alt="Hi, I'm HEI Yunxi (Austin). I build AI apps and immersive 3D experiences." />
+</p>
+
+## HEI Yunxi（黑昀熙）
 
 🎓 MSc Metaverse Technology @ **The Hong Kong Polytechnic University** · BEng Software Engineering @ **CQUPT**
 
@@ -6,7 +13,19 @@
 
 ---
 
-### 🔭 What I'm Interesting On
+### GitHub Activity
+
+<p align="center">
+  <img width="49%" src="./profile/stats.svg" alt="GitHub stars, commits, pull requests, issues and contributions" />
+  <img width="49%" src="./profile/languages.svg" alt="Language percentages by code size in public repositories" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img width="100%" src="./profile/snake.svg" alt="A snake eating the squares on my GitHub contribution graph" />
+</picture>
+
+### 🔭 My Interests
 
 - System Design — Building scalable, reliable, and maintainable software architectures.
 - AI Applications — Applying AI technologies to solve practical problems and create intelligent products.
@@ -41,7 +60,7 @@ Intelligent fire detection and prevention management system for industrial envir
 
 **AI / ML:** LangGraph · RAG · LLM APIs · Prompt Engineering
 
-**Frontend:** Vue 3 · Recat · Three.js · HTML / CSS / JS
+**Frontend:** Vue 3 · React · Three.js · HTML / CSS / JS
 
 **Backend:** MySQL · API Design · System Architecture
 
