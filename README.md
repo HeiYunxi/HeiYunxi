@@ -13,17 +13,6 @@ https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration
 
 ---
 
-### GitHub Activity
-
-<p align="center">
-  <img width="420" src="./profile/languages.svg" alt="Language percentages by code size in public repositories" />
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img width="100%" src="./profile/snake.svg" alt="A snake eating the squares on my GitHub contribution graph" />
-</picture>
-
 ### 🔭 My Interests
 
 - System Design — Building scalable, reliable, and maintainable software architectures.
@@ -71,3 +60,13 @@ Intelligent fire detection and prevention management system for industrial envir
 - 📧 heiyunxi@163.com
 - 💬 WeChat: Austin_3663
 
+### GitHub Activity
+
+<p align="center">
+  <img width="420" src="./profile/languages.svg" alt="Language percentages by code size in public repositories" />
+</p>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img width="100%" src="./profile/snake.svg" alt="A snake eating the squares on my GitHub contribution graph" />
+</picture>
