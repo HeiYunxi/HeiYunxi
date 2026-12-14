@@ -1,0 +1,54 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '17 16 * * *' # 00:17 Asia/Taipei
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/profile.yml']
+
+permissions:
+  contents: write
+
+concurrency: profile-assets
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Render contribution snakes
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            profile/snake.svg?color_snake=#0d9488
+            profile/snake-dark.svg?palette=github-dark&color_snake=#2dd4bf
+      - name: Render GitHub statistics
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&theme=github_dark&title_color=5eead4&icon_color=2dd4bf&hide_border=true&card_width=420
+          path: profile/stats.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+      - name: Render language breakdown
+        uses: stats-organization/github-readme-stats-action@e867442cca6115477f84d4b8c37dc6f340df6dbe # v2.1.1
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=8&theme=github_dark&title_color=5eead4&hide_border=true&card_width=420
+          path: profile/languages.svg
+          token: ${{ github.token }}
+          fail_on_error: true
+      - name: Save updated images
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add profile/{snake,snake-dark,stats,languages}.svg
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore(profile): refresh activity cards and snakes'
+            git push origin HEAD:main
+          fi
